@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./github_pixel_avatar.gif" alt="Avatar pixel art de Nicolás" width="160">
-
 # Nicolás Fajardo Daza
 
 **Científico de datos** · ML aplicado a la industria del entretenimiento en vivo y asistentes con IA para equipos de negocio
